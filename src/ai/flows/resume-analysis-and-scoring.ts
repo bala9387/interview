@@ -25,7 +25,7 @@ const ResumeAnalysisOutputSchema = z.object({
   skills: z.array(z.string()).describe('List of skills extracted from the resume.'),
   atsCompatibilityScore: z
     .number()
-    .describe('A score indicating the resume''s compatibility with Applicant Tracking Systems (ATS).'),
+    .describe('A score indicating the resume\'s compatibility with Applicant Tracking Systems (ATS).'),
   overallScore: z.number().describe('An overall score for the resume.'),
   rewriteSuggestions: z.string().describe('Suggestions for improving the resume.'),
 });
