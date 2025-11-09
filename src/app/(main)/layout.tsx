@@ -5,7 +5,7 @@ import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <SidebarProvider>
-      <div className="min-h-svh bg-background">
+      <div className="bg-background">
         <AppSidebar />
         <SidebarInset>
           <Header />
