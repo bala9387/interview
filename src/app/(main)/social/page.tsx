@@ -81,68 +81,70 @@ export default function SocialPage() {
   }, [state, toast]);
 
   return (
-    <div className="max-w-3xl mx-auto p-4 sm:p-6 lg:p-8">
-        <div className="flex justify-end mb-4">
-            <Dialog open={open} onOpenChange={setOpen}>
-              <DialogTrigger asChild>
-                <Button><Plus className="mr-2 h-4 w-4" />Create Post</Button>
-              </DialogTrigger>
-              <DialogContent className="sm:max-w-[425px]">
-                <DialogHeader>
-                  <DialogTitle>Create a new post</DialogTitle>
-                  <DialogDescription>
-                    Share your thoughts, ask questions, or post a job opening.
-                  </DialogDescription>
-                </DialogHeader>
-                <form action={formAction} ref={formRef} className="grid gap-4 py-4">
-                  <div className="grid grid-cols-4 items-center gap-4">
-                    <Label htmlFor="content" className="text-right">
-                      Content
-                    </Label>
-                    <Textarea id="content" name="content" className="col-span-3" placeholder="What's on your mind?" required/>
-                  </div>
-                <DialogFooter>
-                  <SubmitButton />
-                </DialogFooter>
-                </form>
-              </DialogContent>
-            </Dialog>
-        </div>
+    <div className="p-4 sm:p-6 lg:p-8">
+        <div className="max-w-3xl mx-auto">
+            <div className="flex justify-end mb-4">
+                <Dialog open={open} onOpenChange={setOpen}>
+                <DialogTrigger asChild>
+                    <Button><Plus className="mr-2 h-4 w-4" />Create Post</Button>
+                </DialogTrigger>
+                <DialogContent className="sm:max-w-[425px]">
+                    <DialogHeader>
+                    <DialogTitle>Create a new post</DialogTitle>
+                    <DialogDescription>
+                        Share your thoughts, ask questions, or post a job opening.
+                    </DialogDescription>
+                    </DialogHeader>
+                    <form action={formAction} ref={formRef} className="grid gap-4 py-4">
+                    <div className="grid grid-cols-4 items-center gap-4">
+                        <Label htmlFor="content" className="text-right">
+                        Content
+                        </Label>
+                        <Textarea id="content" name="content" className="col-span-3" placeholder="What's on your mind?" required/>
+                    </div>
+                    <DialogFooter>
+                    <SubmitButton />
+                    </DialogFooter>
+                    </form>
+                </DialogContent>
+                </Dialog>
+            </div>
 
-        <div className="space-y-4">
-            {initialPosts.map((post, index) => (
-                <Card key={index}>
-                    <CardHeader className="flex flex-row items-start gap-4 space-y-0">
-                        <Avatar>
-                            <AvatarImage src={post.author.avatar} alt={post.author.name} data-ai-hint={post.author.hint} />
-                            <AvatarFallback>{post.author.name.charAt(0)}</AvatarFallback>
-                        </Avatar>
-                        <div className="w-full">
-                            <div className="flex items-center justify-between">
-                                <div className="flex items-baseline gap-2">
-                                    <p className="font-semibold">{post.author.name}</p>
-                                    <p className="text-sm text-muted-foreground">@{post.author.handle}</p>
+            <div className="space-y-4">
+                {initialPosts.map((post, index) => (
+                    <Card key={index}>
+                        <CardHeader className="flex flex-row items-start gap-4 space-y-0">
+                            <Avatar>
+                                <AvatarImage src={post.author.avatar} alt={post.author.name} data-ai-hint={post.author.hint} />
+                                <AvatarFallback>{post.author.name.charAt(0)}</AvatarFallback>
+                            </Avatar>
+                            <div className="w-full">
+                                <div className="flex items-center justify-between">
+                                    <div className="flex items-baseline gap-2">
+                                        <p className="font-semibold">{post.author.name}</p>
+                                        <p className="text-sm text-muted-foreground">@{post.author.handle}</p>
+                                    </div>
+                                    <p className="text-sm text-muted-foreground">{post.time}</p>
                                 </div>
-                                <p className="text-sm text-muted-foreground">{post.time}</p>
                             </div>
-                        </div>
-                    </CardHeader>
-                    <CardContent>
-                        <p className="whitespace-pre-wrap">{post.content}</p>
-                    </CardContent>
-                    <CardFooter className="flex justify-between border-t pt-4">
-                        <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
-                            <MessageCircle className="h-4 w-4"/> {post.comments}
-                        </Button>
-                        <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
-                            <Heart className="h-4 w-4"/> {post.likes}
-                        </Button>
-                        <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
-                            <Share2 className="h-4 w-4"/> Share
-                        </Button>
-                    </CardFooter>
-                </Card>
-            ))}
+                        </CardHeader>
+                        <CardContent>
+                            <p className="whitespace-pre-wrap">{post.content}</p>
+                        </CardContent>
+                        <CardFooter className="flex justify-between border-t pt-4">
+                            <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
+                                <MessageCircle className="h-4 w-4"/> {post.comments}
+                            </Button>
+                            <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
+                                <Heart className="h-4 w-4"/> {post.likes}
+                            </Button>
+                            <Button variant="ghost" size="sm" className="flex items-center gap-2 text-muted-foreground">
+                                <Share2 className="h-4 w-4"/> Share
+                            </Button>
+                        </CardFooter>
+                    </Card>
+                ))}
+            </div>
         </div>
     </div>
   );
