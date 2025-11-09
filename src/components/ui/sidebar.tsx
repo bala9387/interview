@@ -324,12 +324,6 @@ const SidebarInset = React.forwardRef<
       className={cn(
         "relative flex-1 bg-background z-40",
         "peer-data-[variant=inset]:m-0 peer-data-[variant=inset]:md:m-0",
-        "peer-data-[state=expanded]:peer-data-[variant=sidebar]:pl-[--sidebar-width]",
-        "peer-data-[state=expanded]:peer-data-[variant=floating]:pl-[--sidebar-width]",
-        "peer-data-[state=expanded]:peer-data-[variant=inset]:pl-[--sidebar-width]",
-        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=sidebar]:pl-[--sidebar-width-icon]",
-        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=floating]:pl-[calc(var(--sidebar-width-icon)+theme(spacing.4))]",
-        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=inset]:pl-[calc(var(--sidebar-width-icon)+theme(spacing.4))]",
         className
       )}
       {...props}
@@ -767,3 +761,5 @@ export {
   SidebarTrigger,
   useSidebar,
 }
+
+    
