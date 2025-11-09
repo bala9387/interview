@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Flame, Star, Activity } from "lucide-react";
 import { CriChart } from "@/components/dashboard/cri-chart";
 import { StatCard } from "@/components/dashboard/stat-card";
@@ -48,14 +49,18 @@ export default function DashboardPage() {
                     <h4 className="font-semibold">Practice a Mock Interview</h4>
                     <p className="text-sm text-muted-foreground">Focus on Behavioral questions for a Product Manager role.</p>
                 </div>
-                <Button>Start Now</Button>
+                <Button asChild>
+                  <Link href="/mock-interview">Start Now</Link>
+                </Button>
                </div>
                <div className="flex items-center justify-between p-3 bg-secondary rounded-lg">
                 <div>
                     <h4 className="font-semibold">Analyze a Job Poster</h4>
                     <p className="text-sm text-muted-foreground">See how you match up to a Senior SWE role at Google.</p>
                 </div>
-                <Button>Analyze</Button>
+                <Button asChild>
+                  <Link href="/poster-analyzer">Analyze</Link>
+                </Button>
                </div>
             </CardContent>
           </Card>
