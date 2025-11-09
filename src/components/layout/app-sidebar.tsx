@@ -45,13 +45,22 @@ export function AppSidebar() {
 
   return (
     <Sidebar>
-      <SidebarHeader>
+      <SidebarHeader className="flex items-center justify-between">
         <Link href="/dashboard" className="flex items-center gap-2">
           <Bot className="h-8 w-8" />
           <span className="text-xl font-bold font-headline text-sidebar-foreground group-data-[collapsible=icon]:hidden">
             CareerAI
           </span>
         </Link>
+        <SidebarMenuButton
+          onClick={toggleSidebar}
+          tooltip={{ children: "Collapse", side: 'right' }}
+          className="group-data-[collapsible=icon]:rotate-180"
+          variant="ghost"
+          size="icon"
+        >
+          <ChevronsLeft />
+        </SidebarMenuButton>
       </SidebarHeader>
       <SidebarContent>
         <SidebarMenu>
@@ -107,15 +116,6 @@ export function AppSidebar() {
                     <HelpCircle />
                     <span>Help</span>
                 </Link>
-                </SidebarMenuButton>
-            </SidebarMenuItem>
-             <SidebarMenuItem>
-                <SidebarMenuButton
-                onClick={toggleSidebar}
-                tooltip={{ children: "Collapse", side: 'right' }}
-                >
-                <ChevronsLeft className="duration-200 group-data-[collapsible=icon]:rotate-180" />
-                <span>Collapse</span>
                 </SidebarMenuButton>
             </SidebarMenuItem>
         </SidebarMenu>
