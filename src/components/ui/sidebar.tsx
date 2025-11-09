@@ -141,7 +141,7 @@ const SidebarProvider = React.forwardRef<
               } as React.CSSProperties
             }
             className={cn(
-              "group/sidebar-wrapper relative flex min-h-svh w-full",
+              "group/sidebar-wrapper relative flex w-full",
               className
             )}
             ref={ref}
@@ -317,9 +317,21 @@ const SidebarInset = React.forwardRef<
   HTMLDivElement,
   React.ComponentProps<"main">
 >(({ className, ...props }, ref) => {
+  const { openMobile, setOpenMobile } = useSidebar()
+
+  const handleInsetClick = (event: React.MouseEvent<HTMLDivElement>) => {
+    if (openMobile) {
+      // Don't close if clicking on something that is not the direct main element
+      // (e.g. a button inside the main content)
+      if (event.target !== event.currentTarget) return
+      setOpenMobile(false)
+    }
+  }
+
   return (
     <main
       ref={ref}
+      onClick={handleInsetClick}
       className={cn(
         "relative flex-1 bg-background z-10",
         "peer-data-[variant=inset]:m-0 peer-data-[variant=inset]:md:m-0",
