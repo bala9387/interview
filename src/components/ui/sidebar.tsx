@@ -322,7 +322,7 @@ const SidebarInset = React.forwardRef<
     <main
       ref={ref}
       className={cn(
-        "relative flex min-h-svh flex-1 flex-col bg-background z-40",
+        "relative flex-1 bg-background z-40",
         "peer-data-[variant=sidebar]:md:ml-[--sidebar-width-icon]",
         "peer-data-[state=expanded]:peer-data-[variant=sidebar]:md:ml-[--sidebar-width]",
         "peer-data-[variant=inset]:min-h-[calc(100svh-theme(spacing.4))]",
