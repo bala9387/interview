@@ -5,11 +5,11 @@ import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
     <SidebarProvider>
-      <div className="min-h-screen">
+      <div className="min-h-screen bg-background">
         <AppSidebar />
         <SidebarInset>
           <Header />
-          <main className="min-h-[calc(100vh-4rem)]">
+          <main className="p-4 sm:p-6 lg:p-8">
             {children}
           </main>
         </SidebarInset>
