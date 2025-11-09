@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A diverse group of professionals collaborating in a modern office.",
+      "imageUrl": "https://images.unsplash.com/photo-1647188098584-6609fa237329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9mZXNzaW9uYWxzJTIwY29sbGFib3JhdGluZ3xlbnwwfHx8fDE3NjI2NzY2ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professionals collaborating"
+    },
+    {
+      "id": "python-course",
+      "description": "Python logo on a dark background with code snippets.",
+      "imageUrl": "https://images.unsplash.com/photo-1523800503107-5bc3ba2a6f81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxweXRob24lMjBjb2RlfGVufDB8fHx8MTc2MjU3NjkyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "python code"
+    },
+    {
+      "id": "react-course",
+      "description": "React logo with abstract background.",
+      "imageUrl": "https://images.unsplash.com/photo-1758582268064-1ad3b2699ce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyZWFjdCUyMGxvZ298ZW58MHx8fHwxNzYyNjc2NjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "react logo"
+    },
+    {
+      "id": "java-course",
+      "description": "Java logo with a coffee cup.",
+      "imageUrl": "https://images.unsplash.com/photo-1728406970272-1b68f161df6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8amF2YSUyMGxvZ298ZW58MHx8fHwxNzYyNjc2NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "java logo"
+    },
+    {
+      "id": "sql-course",
+      "description": "SQL database diagram.",
+      "imageUrl": "https://images.unsplash.com/photo-1644173308443-830f712f6789?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhYmFzZSUyMGRpYWdyYW18ZW58MHx8fHwxNzYyNjc2NjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "database diagram"
+    },
+    {
+      "id": "profile-1",
+      "description": "Professional headshot of a woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjU3MzY3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "profile-2",
+      "description": "Professional headshot of a man.",
+      "imageUrl": "https://images.unsplash.com/photo-1583195763986-0231686dcd43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI2NDU4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "profile-3",
+      "description": "Professional headshot of a person.",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI1OTQ3NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "profile-4",
+      "description": "Professional headshot of another person.",
+      "imageUrl": "https://images.unsplash.com/photo-1464890064245-e40511fcf984?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjI2NzY2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person headshot"
+    }
+  ]
 }
