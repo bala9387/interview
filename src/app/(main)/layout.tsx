@@ -6,8 +6,8 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
   return (
     <SidebarProvider>
       <div className="min-h-svh bg-background">
+        <AppSidebar />
         <SidebarInset>
-          <AppSidebar />
           <Header />
           <main>
             {children}
