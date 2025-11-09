@@ -44,7 +44,7 @@ export default function PosterAnalyzerPage() {
   };
 
   return (
-    <div className="grid gap-8 md:grid-cols-3">
+    <div className="grid gap-8 md:grid-cols-3 p-4 sm:p-6 lg:p-8">
       <div className="md:col-span-1">
         <Card>
           <CardHeader>
