@@ -10,6 +10,7 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarFooter,
+  useSidebar,
 } from '@/components/ui/sidebar';
 import {
   LayoutDashboard,
@@ -22,7 +23,8 @@ import {
   Calendar,
   Settings,
   HelpCircle,
-  User
+  User,
+  ChevronsLeft,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
@@ -39,6 +41,7 @@ const navItems = [
 
 export function AppSidebar() {
   const pathname = usePathname();
+  const { toggleSidebar, state } = useSidebar();
 
   return (
     <Sidebar>
@@ -104,6 +107,15 @@ export function AppSidebar() {
                     <HelpCircle />
                     <span>Help</span>
                 </Link>
+                </SidebarMenuButton>
+            </SidebarMenuItem>
+             <SidebarMenuItem>
+                <SidebarMenuButton
+                onClick={toggleSidebar}
+                tooltip={{ children: "Collapse", side: 'right' }}
+                >
+                <ChevronsLeft className="duration-200 group-data-[collapsible=icon]:rotate-180" />
+                <span>Collapse</span>
                 </SidebarMenuButton>
             </SidebarMenuItem>
         </SidebarMenu>
