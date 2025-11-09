@@ -141,7 +141,7 @@ const SidebarProvider = React.forwardRef<
               } as React.CSSProperties
             }
             className={cn(
-              "group/sidebar-wrapper flex min-h-svh w-full has-[[data-variant=inset]]:bg-sidebar",
+              "group/sidebar-wrapper flex w-full",
               className
             )}
             ref={ref}
@@ -198,7 +198,7 @@ const Sidebar = React.forwardRef<
           <SheetContent
             data-sidebar="sidebar"
             data-mobile="true"
-            className="w-[--sidebar-width] bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden"
+            className="w-[--sidebar-width] bg-sidebar p-0 text-sidebar-foreground [&>button]:hidden z-[200]"
             style={
               {
                 "--sidebar-width": SIDEBAR_WIDTH_MOBILE,
@@ -322,8 +322,14 @@ const SidebarInset = React.forwardRef<
     <main
       ref={ref}
       className={cn(
-        "relative flex-1 bg-background z-40 min-h-svh",
-        "peer-data-[variant=inset]:min-h-[calc(100svh-theme(spacing.4))]",
+        "relative flex-1 bg-background z-40",
+        "peer-data-[variant=inset]:m-0 peer-data-[variant=inset]:md:m-0",
+        "peer-data-[state=expanded]:peer-data-[variant=sidebar]:pl-[--sidebar-width]",
+        "peer-data-[state=expanded]:peer-data-[variant=floating]:pl-[--sidebar-width]",
+        "peer-data-[state=expanded]:peer-data-[variant=inset]:pl-[--sidebar-width]",
+        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=sidebar]:pl-[--sidebar-width-icon]",
+        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=floating]:pl-[calc(var(--sidebar-width-icon)+theme(spacing.4))]",
+        "peer-data-[collapsible=icon]:peer-data-[state=collapsed]:peer-data-[variant=inset]:pl-[calc(var(--sidebar-width-icon)+theme(spacing.4))]",
         className
       )}
       {...props}
