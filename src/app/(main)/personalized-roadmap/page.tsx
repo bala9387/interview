@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { handleGenerateRoadmap } from '@/lib/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -29,7 +30,7 @@ function SubmitButton() {
 }
 
 export default function PersonalizedRoadmapPage() {
-  const [state, formAction] = useFormState(handleGenerateRoadmap, initialState);
+  const [state, formAction] = useActionState(handleGenerateRoadmap, initialState);
 
   return (
     <div className="grid gap-8 md:grid-cols-3">

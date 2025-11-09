@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { handlePostModeration } from '@/lib/actions';
 import { useEffect, useRef } from 'react';
 import { useToast } from "@/hooks/use-toast"
@@ -55,7 +56,7 @@ function SubmitButton() {
 }
 
 export default function SocialPage() {
-  const [state, formAction] = useFormState(handlePostModeration, initialState);
+  const [state, formAction] = useActionState(handlePostModeration, initialState);
   const [open, setOpen] =  useState(false);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
