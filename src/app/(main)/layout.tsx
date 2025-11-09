@@ -9,7 +9,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
         <AppSidebar />
         <SidebarInset>
           <Header />
-          <main className="min-h-[calc(100vh-4rem)] p-4 sm:p-6 lg:p-8">
+          <main className="min-h-[calc(100vh-4rem)]">
             {children}
           </main>
         </SidebarInset>
