@@ -1,3 +1,5 @@
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -28,6 +30,14 @@ const features = [
 ];
 
 export default function LandingPage() {
+  const handleLearnMoreClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const featuresSection = document.getElementById('features');
+    if (featuresSection) {
+      featuresSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <div className="flex min-h-screen flex-col bg-background">
       <header className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
@@ -58,8 +68,8 @@ export default function LandingPage() {
               <Button size="lg" asChild>
                 <Link href="/dashboard">Start for Free</Link>
               </Button>
-              <Button size="lg" variant="outline">
-                Learn More
+              <Button size="lg" variant="outline" asChild>
+                <Link href="#features" onClick={handleLearnMoreClick}>Learn More</Link>
               </Button>
             </div>
           </div>

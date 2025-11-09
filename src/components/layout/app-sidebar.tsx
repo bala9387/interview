@@ -22,6 +22,7 @@ import {
   Calendar,
   Settings,
   HelpCircle,
+  User
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
@@ -69,6 +70,18 @@ export function AppSidebar() {
       </SidebarContent>
       <SidebarFooter>
         <SidebarMenu>
+            <SidebarMenuItem>
+                <SidebarMenuButton
+                asChild
+                isActive={pathname === "/profile"}
+                tooltip={{ children: "Profile", side: 'right' }}
+                >
+                <Link href="/profile">
+                    <User />
+                    <span>Profile</span>
+                </Link>
+                </SidebarMenuButton>
+            </SidebarMenuItem>
             <SidebarMenuItem>
                 <SidebarMenuButton
                 asChild
